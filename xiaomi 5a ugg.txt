@@ -1,0 +1,223 @@
+XIAOMI REDMI NOTE 5A (UGGLITE)
+PRIVACY / CUSTOM PHONE PROJECT GUIDE
+
+Goal:
+Create a more customizable and privacy-focused phone by unlocking the bootloader,
+installing a custom recovery, flashing a custom ROM, and configuring the system.
+
+IMPORTANT:
+- Unlocking the bootloader will erase all user data.
+- Make sure the battery is charged.
+- Always use files made specifically for Redmi Note 5A (ugglite).
+
+==================================================
+1. REQUIRED THINGS
+==================================================
+
+Hardware:
+- Xiaomi Redmi Note 5A (ugglite)
+- USB cable
+- PC (Windows/Linux)
+
+Software:
+- Xiaomi USB drivers
+- ADB & Fastboot Platform Tools
+- Mi Unlock Tool
+- OrangeFox Recovery for Redmi Note 5A (ugglite)
+- Compatible custom ROM
+- Magisk (optional root)
+
+==================================================
+2. PREPARING THE PHONE
+==================================================
+
+On the phone:
+
+1. Go to:
+
+Settings -> About phone
+
+2. Tap "MIUI version" several times
+to enable Developer Options.
+
+3. Go to:
+
+Settings -> Additional settings -> Developer options
+
+Enable:
+
+- OEM unlocking
+- USB debugging
+
+4. Add your Xiaomi account:
+
+Developer options ->
+Mi Unlock status ->
+Add account and device
+
+==================================================
+3. UNLOCKING THE BOOTLOADER
+==================================================
+
+1. Download Mi Unlock Tool on PC.
+
+2. Log in with the same Xiaomi account
+connected to the phone.
+
+3. Turn off the phone.
+
+4. Enter Fastboot mode:
+
+Hold:
+POWER + Volume Down (-)
+
+5. Connect the phone to the PC.
+
+6. Open Mi Unlock Tool.
+
+7. Unlock the bootloader.
+
+NOTE:
+Xiaomi may require a waiting period before unlocking.
+
+After unlocking:
+- The phone will be factory reset.
+
+==================================================
+4. INSTALLING ADB AND FASTBOOT
+==================================================
+
+Install Android Platform Tools.
+
+Check connection:
+
+adb devices
+
+Fastboot mode:
+
+fastboot devices
+
+The device should appear.
+
+==================================================
+5. INSTALLING ORANGEFOX RECOVERY
+==================================================
+
+1. Download OrangeFox Recovery for:
+
+Xiaomi Redmi Note 5A (ugglite)
+
+2. Rename recovery file:
+
+recovery.img
+
+3. Put it into the platform-tools folder.
+
+4. Boot the phone into Fastboot mode:
+
+POWER + Volume Down
+
+5. Flash OrangeFox:
+
+fastboot flash recovery recovery.img
+
+6. Boot into recovery:
+
+POWER + Volume Up (+)
+
+==================================================
+6. ORANGEFOX RECOVERY FEATURES
+==================================================
+
+OrangeFox allows you to:
+
+- Install custom ROMs
+- Create backups
+- Wipe partitions
+- Install Magisk
+- Manage system files
+- Restore the phone
+
+Always create a backup before modifying the system.
+
+==================================================
+7. INSTALLING CUSTOM ROM
+==================================================
+
+Steps:
+
+1. Download a ROM compatible with Redmi Note 5A.
+
+2. Copy ROM ZIP to the phone.
+
+3. Boot into OrangeFox.
+
+4. Wipe required partitions.
+
+5. Install the ROM ZIP.
+
+6. Reboot system.
+
+==================================================
+8. ROOT WITH MAGISK (OPTIONAL)
+==================================================
+
+Magisk allows root access.
+
+Possible features:
+
+- Advanced system control
+- Root applications
+- Custom modules
+
+Install through OrangeFox or patched boot image.
+
+==================================================
+9. PRIVACY CONFIGURATION
+==================================================
+
+Recommended setup:
+
+Applications:
+- F-Droid
+- Signal
+- Aegis Authenticator
+- NewPipe
+- Open Camera
+
+Settings:
+- Remove unnecessary apps
+- Control permissions
+- Use private DNS
+- Disable unnecessary services
+- Use firewall tools
+Optional:
+-kalinet hunter tools install same as rom
+==================================================
+10. OFFLINE MAPS
+==================================================
+
+For offline navigation:
+
+- Organic Maps
+- OsmAnd
+
+Download maps before traveling.
+
+==================================================
+FINAL RESULT
+==================================================
+
+Xiaomi Redmi Note 5A becomes:
+
+- Bootloader unlocked
+- Custom recovery installed
+- Custom operating system
+- Optional root access
+- Privacy-focused setup
+- Offline maps
+- Full control over the device
+
+
+This project is made for encrypted phone By W1DEV
+Instagram w1dev.01
