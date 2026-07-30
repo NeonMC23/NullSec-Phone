@@ -1,4 +1,3 @@
-```markdown
 # 📱 Xiaomi Redmi Note 5A (ugglite)
 ## Privacy / Custom Phone Project
 
