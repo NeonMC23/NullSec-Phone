@@ -1,4 +1,5 @@
 # 📱 Xiaomi Redmi Note 5A (ugglite)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ## Privacy / Custom Phone Project
 
 > Transform your **Xiaomi Redmi Note 5A (ugglite)** into a customizable, privacy-focused Android device with a custom ROM, recovery, optional root, and open-source applications.
