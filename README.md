@@ -194,7 +194,7 @@ OrangeFox Recovery allows you to:
 ---
 
 # 📱 Installing a Custom ROM
-
+https://xdaforums.com/t/rom-7-1-2-unofficial-darkness-redefined-forredmi-note-5a-ugglite.3811694/
 1. Download a ROM compatible with **ugglite**
 2. Copy the ZIP file to the phone
 3. Boot into OrangeFox
