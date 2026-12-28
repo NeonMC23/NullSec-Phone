@@ -1,3 +1,5 @@
+## This repository is not maintained anymore
+
 # 📱 Xiaomi Redmi Note 5A (ugglite)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ## Privacy / Custom Phone Project
